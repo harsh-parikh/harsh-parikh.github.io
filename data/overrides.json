@@ -47,6 +47,18 @@
       "url": "https://doi.org/10.1093/jncics/pkag078"
     },
     {
+      "match": "frailty and home time loss after surgical resection",
+      "venue": "Journal of Geriatric Oncology",
+      "url": "https://doi.org/10.1016/j.jgo.2026.104663",
+      "authors": ["Lauren Raymond-King", "Sean McGrath", "Bhramar Mukherjee", "Harsh Parikh", "John Rothen", "Michaela A. Dinan", "Pamela R. Soulos", "Cary P. Gross", "Natalia Festa", "John W. Kunstman"]
+    },
+    {
+      "match": "associations between vanilla livelihoods and wildlife hunting",
+      "venue": "Biological Conservation",
+      "url": "https://doi.org/10.1016/j.biocon.2026.112165",
+      "authors": ["Camille M.M. DeSisto", "Lev Kolinski", "Jean Yves Rabezara", "Harsh Parikh", "Prisca Rahary", "Michelle Pender", "James Moody", "Randall Kramer", "Voahangy Soarimalala", "Charles L. Nunn"]
+    },
+    {
       "match": "cicadas: a simulation-based framework",
       "authors": ["M McCauley", "TM Westover", "P Wynn", "S Sartipi", "N Turley", "Z Akras", "P Colin", "Webb", "Struck", "Kim", "Cheng", "Sun", "Houle", "Rudin", "Volfovsky", "Harsh Parikh", "Fernandes", "Zafar", "Westover"]
     },
@@ -57,9 +69,9 @@
     },
     {
       "match": "dissecting systemic and systematic biases in pulse oximetry",
-      "venue": "The Canadian Journal of Statistics (accepted)",
+      "venue": "The Canadian Journal of Statistics",
       "year": "2026",
-      "url": "https://arxiv.org/abs/2604.18291",
+      "url": "https://doi.org/10.1002/cjs.70102",
       "authors": ["Lillian Rountree", "Harsh Parikh", "Bhramar Mukherjee"]
     },
     {
@@ -74,11 +86,6 @@
       "match": "towards optimal estimators for randomized control trials",
       "url": "https://arxiv.org/abs/2607.23254",
       "authors": ["Harsh Parikh", "Gabriel Levin-Konigsberg", "Nilesh Tripuraneni", "Dhruv Madeka", "Michael I. Jordan", "Dean Foster", "Dominique Perrault-Joncas", "Alexander Volfovsky"]
-    },
-    {
-      "match": "mind the sim-to-real gap",
-      "url": "https://arxiv.org/abs/2605.21458",
-      "authors": ["Harsh Parikh", "Gabriel Levin-Konigsberg", "Dominique Perrault-Joncas", "Alexander Volfovsky"]
     },
     {
       "match": "demystifying prediction powered inference",
@@ -99,18 +106,18 @@
   ],
   "additions": [
     {
-      "title": "Vanilla farming shapes wildlife hunting pressures in northeast Madagascar",
-      "authors": ["Camille DeSisto", "Lev Kolinski", "Jean Yves Rabezara", "Harsh Parikh", "Prisca Rahary", "Michelle Pender", "James Moody", "Randall Kramer", "Voahangy Soarimalala", "Charles L. Nunn"],
-      "venue": "Biological Conservation (accepted)",
+      "title": "Exploration and Experimentation with a Misspecified Simulator",
+      "authors": ["Harsh Parikh", "Gabriel Levin-Konigsberg", "Sohrab Andaz", "Akhil Bagaria", "Dominique Perrault-Joncas", "Alexander Volfovsky"],
+      "venue": "arXiv preprint arXiv:2605.21458",
       "year": "2026",
-      "url": ""
+      "url": "https://arxiv.org/abs/2605.21458"
     },
     {
-      "title": "Characterizing Underrepresentation in Generalizing Causal Survival Estimates",
-      "authors": ["Bolun Liu", "Sean McGrath", "Yiren Hou", "Elizabeth Stuart", "Harsh Parikh"],
+      "title": "Characterizing Underrepresentation when Generalizing Causal Survival Estimates",
+      "authors": ["Bolun Liu", "Sean McGrath", "Yiren Hou", "Elizabeth A. Stuart", "Harsh Parikh"],
       "venue": "Advances in Neural Information Processing Systems (NeurIPS), accepted",
       "year": "2026",
-      "url": ""
+      "url": "https://arxiv.org/abs/2611.11923"
     },
     {
       "title": "Proximal causal inference through cross-proxy balancing",
@@ -122,6 +129,7 @@
   ],
   "exclude": [
     "almost-exact matching for interpretable and trustworthy",
-    "sudeepa roy, cynthia rudin, and alexander volfovsky"
+    "sudeepa roy, cynthia rudin, and alexander volfovsky",
+    "mind the sim-to-real gap"
   ]
 }

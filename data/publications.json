@@ -1,8 +1,8 @@
 {
   "scholar_id": "uCrw1ZMAAAAJ",
   "author": "Harsh Parikh",
-  "fetched_at": "2026-10-26T11:49:50.620888+00:00",
-  "count": 50,
+  "fetched_at": "2026-12-07T17:57:46.060875+00:00",
+  "count": 51,
   "publications": [
     {
       "title": "The epidemiology of artificial intelligence",
@@ -17,10 +17,52 @@
       ],
       "venue": "Nature Health",
       "year": "2026",
-      "citations": 0,
+      "citations": 1,
       "url": "https://www.nature.com/articles/s44360-026-00188-w",
       "scholar_id": "uCrw1ZMAAAAJ:rO6llkc54NcC",
       "pin": 1
+    },
+    {
+      "title": "Frailty and home time loss after surgical resection for patients with non-metastatic pancreatic cancer",
+      "authors_raw": "Lauren Raymond-King and Sean McGrath and Bhramar Mukherjee and Harsh Parikh and John Rothen and Michaela A. Dinan and Pamela R. Soulos and Cary P. Gross and Natalia Festa and John W. Kunstman",
+      "authors": [
+        "Lauren Raymond-King",
+        "Sean McGrath",
+        "Bhramar Mukherjee",
+        "Harsh Parikh",
+        "John Rothen",
+        "Michaela A. Dinan",
+        "Pamela R. Soulos",
+        "Cary P. Gross",
+        "Natalia Festa",
+        "John W. Kunstman"
+      ],
+      "venue": "Journal of Geriatric Oncology",
+      "year": "2027",
+      "citations": 0,
+      "url": "https://doi.org/10.1016/j.jgo.2026.104663",
+      "scholar_id": "uCrw1ZMAAAAJ:b0M2c_1WBrUC"
+    },
+    {
+      "title": "Associations between vanilla livelihoods and wildlife hunting in northeast Madagascar",
+      "authors_raw": "Camille M.M. DeSisto and Lev Kolinski and Jean Yves Rabezara and Harsh Parikh and Prisca Rahary and Michelle Pender and James Moody and Randall Kramer and Voahangy Soarimalala and Charles L. Nunn",
+      "authors": [
+        "Camille M.M. DeSisto",
+        "Lev Kolinski",
+        "Jean Yves Rabezara",
+        "Harsh Parikh",
+        "Prisca Rahary",
+        "Michelle Pender",
+        "James Moody",
+        "Randall Kramer",
+        "Voahangy Soarimalala",
+        "Charles L. Nunn"
+      ],
+      "venue": "Biological Conservation",
+      "year": "2027",
+      "citations": 0,
+      "url": "https://doi.org/10.1016/j.biocon.2026.112165",
+      "scholar_id": "uCrw1ZMAAAAJ:NhqRSupF_l8C"
     },
     {
       "title": "Demystifying prediction powered inference",
@@ -33,7 +75,7 @@
       ],
       "venue": "Harvard Data Science Review (accepted)",
       "year": "2026",
-      "citations": 18,
+      "citations": 23,
       "url": "https://arxiv.org/abs/2601.20819",
       "scholar_id": "uCrw1ZMAAAAJ:ldfaerwXgEUC",
       "note": "co-senior/corresponding author"
@@ -72,7 +114,7 @@
       ],
       "venue": "JAMA Health Forum",
       "year": "2026",
-      "citations": 8,
+      "citations": 9,
       "url": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2843724",
       "scholar_id": "uCrw1ZMAAAAJ:70eg2SAEIzsC"
     },
@@ -89,7 +131,7 @@
       ],
       "venue": "International Conference on Artificial Intelligence and Statistics (AISTATS)",
       "year": "2026",
-      "citations": 6,
+      "citations": 7,
       "url": "https://proceedings.mlr.press/v300/arbour26a.html",
       "scholar_id": "uCrw1ZMAAAAJ:ns9cj8rnVeAC",
       "note": "co-first author",
@@ -97,6 +139,18 @@
         "david arbour",
         "harsh parikh"
       ]
+    },
+    {
+      "title": "Why are there many equally good models? An Anatomy of the Rashomon Effect",
+      "authors_raw": "Harsh Parikh",
+      "authors": [
+        "Harsh Parikh"
+      ],
+      "venue": "arXiv preprint arXiv:2601.06730",
+      "year": "2026",
+      "citations": 5,
+      "url": "https://arxiv.org/abs/2601.06730",
+      "scholar_id": "uCrw1ZMAAAAJ:2P1L_qKh6hAC"
     },
     {
       "title": "The case for an integrated biobanking initiative in South Asia",
@@ -121,7 +175,7 @@
       ],
       "venue": "The Lancet Regional Health-Southeast Asia 49",
       "year": "2026",
-      "citations": 3,
+      "citations": 4,
       "url": "https://doi.org/10.1016/j.lansea.2026.100777",
       "scholar_id": "uCrw1ZMAAAAJ:fPk4N6BV_jEC"
     },
@@ -138,7 +192,7 @@
       ],
       "venue": "JAMA Health Forum",
       "year": "2026",
-      "citations": 2,
+      "citations": 4,
       "url": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2846888",
       "scholar_id": "uCrw1ZMAAAAJ:ZHo1McVdvXMC"
     },
@@ -167,23 +221,59 @@
         "Harsh Parikh",
         "Bhramar Mukherjee"
       ],
-      "venue": "The Canadian Journal of Statistics (accepted)",
+      "venue": "The Canadian Journal of Statistics",
       "year": "2026",
       "citations": 1,
-      "url": "https://arxiv.org/abs/2604.18291",
+      "url": "https://doi.org/10.1002/cjs.70102",
       "scholar_id": "uCrw1ZMAAAAJ:zA6iFVUQeVQC"
     },
     {
-      "title": "Why are there many equally good models? An Anatomy of the Rashomon Effect",
-      "authors_raw": "Harsh Parikh",
+      "title": "When Does Agroforestry Income Reduce Deforestation? Evidence from a Natural Experiment in Madagascar",
+      "authors_raw": "Camille DeSisto and Ranaivo Rasolofoson and Michelle Foley and Harsh Parikh",
       "authors": [
+        "Camille DeSisto",
+        "Ranaivo Rasolofoson",
+        "Michelle Foley",
         "Harsh Parikh"
       ],
-      "venue": "arXiv preprint arXiv:2601.06730",
+      "venue": "arXiv preprint arXiv:2603.13706",
       "year": "2026",
       "citations": 1,
-      "url": "https://arxiv.org/abs/2601.06730",
-      "scholar_id": "uCrw1ZMAAAAJ:2P1L_qKh6hAC"
+      "url": "https://arxiv.org/abs/2603.13706",
+      "scholar_id": "uCrw1ZMAAAAJ:SeFeTyx0c_EC"
+    },
+    {
+      "title": "Controllable Generative Sandbox for Causal Inference",
+      "authors_raw": "Qi Zhang and Harsh Parikh and Ashley Naimi and Razieh Nabi and Christopher Kim and Timothy Lash",
+      "authors": [
+        "Qi Zhang",
+        "Harsh Parikh",
+        "Ashley Naimi",
+        "Razieh Nabi",
+        "Christopher Kim",
+        "Timothy Lash"
+      ],
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), accepted",
+      "year": "2026",
+      "citations": 1,
+      "url": "https://arxiv.org/abs/2603.03587",
+      "scholar_id": "uCrw1ZMAAAAJ:g5m5HwL7SMYC"
+    },
+    {
+      "title": "Characterizing Underrepresentation when Generalizing Causal Survival Estimates",
+      "authors_raw": "B Liu, S McGrath, Y Hou, EA Stuart, H Parikh",
+      "authors": [
+        "Bolun Liu",
+        "Sean McGrath",
+        "Yiren Hou",
+        "Elizabeth A. Stuart",
+        "Harsh Parikh"
+      ],
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS), accepted",
+      "year": "2026",
+      "citations": 0,
+      "url": "https://arxiv.org/abs/2611.11923",
+      "scholar_id": "uCrw1ZMAAAAJ:abG-DnoFyZgC"
     },
     {
       "title": "CICADAS: A simulation-based framework for randomized trial emulation in critical-care seizure treatment",
@@ -216,22 +306,25 @@
       "scholar_id": "uCrw1ZMAAAAJ:f2IySw72cVMC"
     },
     {
-      "title": "Proximal causal inference through cross-proxy balancing",
-      "authors_raw": "GV Ringlein, TQ Nguyen, EA Stuart, H Parikh",
+      "title": "Gendered patterns of reporting childhood abuse and quality of parental relationships across 21 nations: Descriptive findings from the Global Flourishing Study (GFS)",
+      "authors_raw": "Y Hou, H Parikh, E Zang, J Higginbottom, S Saxena, TJ VanderWeele, ...",
       "authors": [
-        "Grace V. Ringlein",
-        "Trang Q. Nguyen",
-        "Elizabeth A. Stuart",
-        "Harsh Parikh"
+        "Y Hou",
+        "H Parikh",
+        "E Zang",
+        "J Higginbottom",
+        "S Saxena",
+        "TJ VanderWeele",
+        "..."
       ],
-      "venue": "arXiv preprint arXiv:2609.38175",
+      "venue": "medRxiv, 2026.10. 12.26365301",
       "year": "2026",
       "citations": 0,
-      "url": "https://arxiv.org/abs/2609.38175",
-      "scholar_id": "uCrw1ZMAAAAJ:bFI3QPDXJZMC"
+      "url": "",
+      "scholar_id": "uCrw1ZMAAAAJ:EUQCXRtRnyEC"
     },
     {
-      "title": "Frailty and low utilization of curative-intent surgical resection in non-metastatic pancreatic cancer",
+      "title": "Frailty and low utilization of curative-intent surgical resection in nonmetastatic pancreatic cancer",
       "authors_raw": "L Raymond-King, S McGrath, B Mukherjee, Y Wang, H Parikh, J Rothen, ...",
       "authors": [
         "L Raymond-King",
@@ -247,6 +340,21 @@
       "citations": 0,
       "url": "https://doi.org/10.1093/jncics/pkag078",
       "scholar_id": "uCrw1ZMAAAAJ:yD5IFk8b50cC"
+    },
+    {
+      "title": "Proximal causal inference through cross-proxy balancing",
+      "authors_raw": "GV Ringlein, TQ Nguyen, EA Stuart, H Parikh",
+      "authors": [
+        "Grace V. Ringlein",
+        "Trang Q. Nguyen",
+        "Elizabeth A. Stuart",
+        "Harsh Parikh"
+      ],
+      "venue": "arXiv preprint arXiv:2609.38175",
+      "year": "2026",
+      "citations": 0,
+      "url": "https://arxiv.org/abs/2609.38175",
+      "scholar_id": "uCrw1ZMAAAAJ:bFI3QPDXJZMC"
     },
     {
       "title": "Towards Optimal Estimators for Randomized Control Trials",
@@ -285,36 +393,6 @@
       "scholar_id": "uCrw1ZMAAAAJ:3s1wT3WcHBgC"
     },
     {
-      "title": "Mind the Sim-to-Real Gap & Think Like a Scientist",
-      "authors_raw": "Harsh Parikh and Gabriel Levin-Konigsberg and Dominique Perrault-Joncas and Alexander Volfovsky",
-      "authors": [
-        "Harsh Parikh",
-        "Gabriel Levin-Konigsberg",
-        "Dominique Perrault-Joncas",
-        "Alexander Volfovsky"
-      ],
-      "venue": "arXiv preprint arXiv:2605.21458",
-      "year": "2026",
-      "citations": 0,
-      "url": "https://arxiv.org/abs/2605.21458",
-      "scholar_id": "uCrw1ZMAAAAJ:u_35RYKgDlwC"
-    },
-    {
-      "title": "When Does Agroforestry Income Reduce Deforestation? Evidence from a Natural Experiment in Madagascar",
-      "authors_raw": "Camille DeSisto and Ranaivo Rasolofoson and Michelle Foley and Harsh Parikh",
-      "authors": [
-        "Camille DeSisto",
-        "Ranaivo Rasolofoson",
-        "Michelle Foley",
-        "Harsh Parikh"
-      ],
-      "venue": "arXiv preprint arXiv:2603.13706",
-      "year": "2026",
-      "citations": 0,
-      "url": "https://arxiv.org/abs/2603.13706",
-      "scholar_id": "uCrw1ZMAAAAJ:SeFeTyx0c_EC"
-    },
-    {
       "title": "TEA-Time: Transporting Effects Across Time",
       "authors_raw": "Harsh Parikh and Gabriel Levin-Konigsberg and Dominique Perrault-Joncas and Alexander Volfovsky",
       "authors": [
@@ -330,76 +408,21 @@
       "scholar_id": "uCrw1ZMAAAAJ:HoB7MX3m0LUC"
     },
     {
-      "title": "Controllable Generative Sandbox for Causal Inference",
-      "authors_raw": "Qi Zhang and Harsh Parikh and Ashley Naimi and Razieh Nabi and Christopher Kim and Timothy Lash",
-      "authors": [
-        "Qi Zhang",
-        "Harsh Parikh",
-        "Ashley Naimi",
-        "Razieh Nabi",
-        "Christopher Kim",
-        "Timothy Lash"
-      ],
-      "venue": "Advances in Neural Information Processing Systems (NeurIPS), accepted",
-      "year": "2026",
-      "citations": 0,
-      "url": "https://arxiv.org/abs/2603.03587",
-      "scholar_id": "uCrw1ZMAAAAJ:g5m5HwL7SMYC"
-    },
-    {
-      "title": "Gendered patterns of reporting childhood abuse and quality of parental relationships across 21 nations: Descriptive findings from the Global Flourishing Study (GFS)",
-      "authors_raw": "Y Hou, H Parikh, E Zang, J Higginbottom, S Saxena, TJ VanderWeele, ...",
-      "authors": [
-        "Y Hou",
-        "H Parikh",
-        "E Zang",
-        "J Higginbottom",
-        "S Saxena",
-        "TJ VanderWeele",
-        "..."
-      ],
-      "venue": "medRxiv, 2026.10. 12.26365301",
-      "year": "2026",
-      "citations": 0,
-      "url": "",
-      "scholar_id": "uCrw1ZMAAAAJ:EUQCXRtRnyEC"
-    },
-    {
       "citations": 0,
       "scholar_id": "",
-      "title": "Vanilla farming shapes wildlife hunting pressures in northeast Madagascar",
+      "title": "Exploration and Experimentation with a Misspecified Simulator",
       "authors": [
-        "Camille DeSisto",
-        "Lev Kolinski",
-        "Jean Yves Rabezara",
         "Harsh Parikh",
-        "Prisca Rahary",
-        "Michelle Pender",
-        "James Moody",
-        "Randall Kramer",
-        "Voahangy Soarimalala",
-        "Charles L. Nunn"
+        "Gabriel Levin-Konigsberg",
+        "Sohrab Andaz",
+        "Akhil Bagaria",
+        "Dominique Perrault-Joncas",
+        "Alexander Volfovsky"
       ],
-      "venue": "Biological Conservation (accepted)",
+      "venue": "arXiv preprint arXiv:2605.21458",
       "year": "2026",
-      "url": "",
-      "authors_raw": "Camille DeSisto and Lev Kolinski and Jean Yves Rabezara and Harsh Parikh and Prisca Rahary and Michelle Pender and James Moody and Randall Kramer and Voahangy Soarimalala and Charles L. Nunn"
-    },
-    {
-      "citations": 0,
-      "scholar_id": "",
-      "title": "Characterizing Underrepresentation in Generalizing Causal Survival Estimates",
-      "authors": [
-        "Bolun Liu",
-        "Sean McGrath",
-        "Yiren Hou",
-        "Elizabeth Stuart",
-        "Harsh Parikh"
-      ],
-      "venue": "Advances in Neural Information Processing Systems (NeurIPS), accepted",
-      "year": "2026",
-      "url": "",
-      "authors_raw": "Bolun Liu and Sean McGrath and Yiren Hou and Elizabeth Stuart and Harsh Parikh"
+      "url": "https://arxiv.org/abs/2605.21458",
+      "authors_raw": "Harsh Parikh and Gabriel Levin-Konigsberg and Sohrab Andaz and Akhil Bagaria and Dominique Perrault-Joncas and Alexander Volfovsky"
     },
     {
       "title": "Who Are We Missing?: A Principled Approach to Characterizing the Underrepresented Population",
@@ -412,7 +435,7 @@
       ],
       "venue": "Journal of the American Statistical Association",
       "year": "2025",
-      "citations": 20,
+      "citations": 23,
       "url": "https://www.tandfonline.com/doi/abs/10.1080/01621459.2025.2495319",
       "scholar_id": "uCrw1ZMAAAAJ:mB3voiENLucC"
     },
@@ -433,9 +456,24 @@
       ],
       "venue": "arXiv preprint arXiv:2508.20301",
       "year": "2025",
-      "citations": 7,
+      "citations": 8,
       "url": "https://arxiv.org/abs/2508.20301",
       "scholar_id": "uCrw1ZMAAAAJ:35N4QoGY0k4C"
+    },
+    {
+      "title": "Data fusion for partial identification of causal effects",
+      "authors_raw": "Quinn Lanners and Cynthia Rudin and Alexander Volfovsky and Harsh Parikh",
+      "authors": [
+        "Quinn Lanners",
+        "Cynthia Rudin",
+        "Alexander Volfovsky",
+        "Harsh Parikh"
+      ],
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+      "year": "2025",
+      "citations": 7,
+      "url": "https://arxiv.org/abs/2505.24296",
+      "scholar_id": "uCrw1ZMAAAAJ:BqipwSGYUEgC"
     },
     {
       "title": "Graph Machine Learning based Doubly Robust Estimator for Network Causal Effects",
@@ -454,19 +492,20 @@
       "scholar_id": "uCrw1ZMAAAAJ:R3hNpaxXUhUC"
     },
     {
-      "title": "Data fusion for partial identification of causal effects",
-      "authors_raw": "Quinn Lanners and Cynthia Rudin and Alexander Volfovsky and Harsh Parikh",
+      "title": "Demystifying Proximal Causal Inference",
+      "authors_raw": "Grace V Ringlein and Trang Quynh Nguyen and Peter P Zandi and Elizabeth A Stuart and Harsh Parikh",
       "authors": [
-        "Quinn Lanners",
-        "Cynthia Rudin",
-        "Alexander Volfovsky",
+        "Grace V Ringlein",
+        "Trang Quynh Nguyen",
+        "Peter P Zandi",
+        "Elizabeth A Stuart",
         "Harsh Parikh"
       ],
-      "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+      "venue": "arXiv preprint arXiv:2512.24413",
       "year": "2025",
-      "citations": 6,
-      "url": "https://arxiv.org/abs/2505.24296",
-      "scholar_id": "uCrw1ZMAAAAJ:BqipwSGYUEgC"
+      "citations": 4,
+      "url": "https://arxiv.org/abs/2512.24413",
+      "scholar_id": "uCrw1ZMAAAAJ:vV6vV6tmYwMC"
     },
     {
       "title": "A cautionary tale on integrating studies with disparate outcome measures for causal inference",
@@ -483,22 +522,6 @@
       "citations": 3,
       "url": "https://arxiv.org/abs/2505.11014",
       "scholar_id": "uCrw1ZMAAAAJ:YFjsv_pBGBYC"
-    },
-    {
-      "title": "Demystifying Proximal Causal Inference",
-      "authors_raw": "Grace V Ringlein and Trang Quynh Nguyen and Peter P Zandi and Elizabeth A Stuart and Harsh Parikh",
-      "authors": [
-        "Grace V Ringlein",
-        "Trang Quynh Nguyen",
-        "Peter P Zandi",
-        "Elizabeth A Stuart",
-        "Harsh Parikh"
-      ],
-      "venue": "arXiv preprint arXiv:2512.24413",
-      "year": "2025",
-      "citations": 3,
-      "url": "https://arxiv.org/abs/2512.24413",
-      "scholar_id": "uCrw1ZMAAAAJ:vV6vV6tmYwMC"
     },
     {
       "title": "Breast cancer and income loss in Denmark: heterogeneous outcomes and longitudinal effects",
@@ -557,7 +580,7 @@
       ],
       "venue": "International Conference on Artificial Intelligence and Statistics (AISTATS)",
       "year": "2024",
-      "citations": 17,
+      "citations": 19,
       "url": "https://proceedings.mlr.press/v238/katta24a.html",
       "scholar_id": "uCrw1ZMAAAAJ:hFOr9nPyWt4C"
     },
@@ -635,7 +658,7 @@
       ],
       "venue": "The Lancet Digital Health",
       "year": "2023",
-      "citations": 41,
+      "citations": 43,
       "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(23)00088-2/fulltext",
       "scholar_id": "uCrw1ZMAAAAJ:9ZlFYXVOiuMC",
       "note": "co-first author",
@@ -657,7 +680,7 @@
       ],
       "venue": "Conference on Uncertainty in Artificial Intelligence (UAI)",
       "year": "2023",
-      "citations": 13,
+      "citations": 14,
       "url": "https://proceedings.mlr.press/v216/lanners23a.html",
       "scholar_id": "uCrw1ZMAAAAJ:ZeXyd9-uunAC"
     },
@@ -696,7 +719,7 @@
       ],
       "venue": "International Conference on Machine Learning (ICML)",
       "year": "2022",
-      "citations": 92,
+      "citations": 96,
       "url": "https://proceedings.mlr.press/v162/parikh22a.html",
       "scholar_id": "uCrw1ZMAAAAJ:5nxA0vEk-isC"
     },
