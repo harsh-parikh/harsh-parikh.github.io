@@ -29,7 +29,7 @@
           html += '<p>No class-wide deadlines are listed on this page right now. Check <a href="https://yale.instructure.com/courses/122186/assignments" target="_blank" rel="noopener">Canvas</a>.</p>';
         }
         if (row) html += '<p>Next class: <a href="#' + row.id + '">' + row.querySelector('.when-date').textContent + ', ' + row.querySelector('.when-lec').textContent + '</a>.</p>';
-        return html + '<p>Check <a href="https://yale.instructure.com/courses/122186/assignments" target="_blank" rel="noopener">Canvas</a> for scribe deadlines.</p>';
+        return html;
       }
     },
     {
