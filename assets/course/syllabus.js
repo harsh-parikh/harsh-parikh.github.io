@@ -166,7 +166,7 @@
       weak: ['pass','fail','hp','letter','threshold','ysph','passing'],
       phrases: ['grading scale','letter grade','cutoff for honors','what is honors','passing grade','what counts as honors'],
       section: '#assessments', title: 'Grading scale',
-      answer: '<p>YSPH uses Honors / High Pass / Pass / Fail:</p><ul><li><strong>≥ 90%</strong> — Honors (H)</li><li><strong>80–89%</strong> — High Pass (HP)</li><li><strong>65–79%</strong> — Pass (P)</li><li><strong>&lt; 65%</strong> — Fail (F)</li></ul>'
+      answer: '<p>BIS 527 uses the following scale for final course percentages.</p><ul><li><strong>&gt; 95%</strong> — Honors (H)</li><li><strong>85% to 95%</strong> — High Pass (HP)</li><li><strong>&gt; 75% and &lt; 85%</strong> — Pass (P)</li><li><strong>≤ 75%</strong> — Fail (F)</li></ul>'
     },
     {
       id: 'homework',

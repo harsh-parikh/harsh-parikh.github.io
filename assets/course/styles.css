@@ -518,6 +518,8 @@ table.cal td.topic.tba{font-weight:400;font-size:15px}
 table.cal .when-date{white-space:normal;font-size:14px}
 table.cal .when-lec{font-size:12px;margin-top:3px}
 .cell-list li+li{margin-top:8px}
+.student-scribes li+li{margin-top:3px}
+.student-scribes + .cell-list,.cell-list + .student-scribes{margin-top:8px}
 .past-tag{font-size:10px;padding:0 5px;margin-left:4px;letter-spacing:.04em}
 .planned-tag{font-size:10px}
 .course-disclosure{border:1px solid var(--border);border-radius:8px;background:var(--bg-card);overflow:hidden}
