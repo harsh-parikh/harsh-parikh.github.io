@@ -29,7 +29,7 @@
           html += '<p>No class-wide deadlines are listed on this page right now. Check <a href="https://yale.instructure.com/courses/122186/assignments" target="_blank" rel="noopener">Canvas</a>.</p>';
         }
         if (row) html += '<p>Next class: <a href="#' + row.id + '">' + row.querySelector('.when-date').textContent + ', ' + row.querySelector('.when-lec').textContent + '</a>.</p>';
-        return html + '<p>Scribe deadlines are in the <a href="#calendar">lecture calendar</a>. Canvas is the deadline of record.</p>';
+        return html + '<p>Check <a href="https://yale.instructure.com/courses/122186/assignments" target="_blank" rel="noopener">Canvas</a> for scribe deadlines.</p>';
       }
     },
     {
@@ -190,7 +190,7 @@
       weak: ['note','notes','latex','deadline','deadlines'],
       phrases: ['scribe notes','what are scribe','what is a scribe','scribing'],
       section: '#assessments', title: 'Scribe notes',
-      answer: '<p>Each student scribes 2 lectures (9% each, 18% total). Assignments are on Canvas and change only for reasons such as illness. A scribe note is a self-contained chapter on the lecture topic, with references, that goes beyond what was covered in class; it becomes a shared resource for everyone. Use the LaTeX template (<a href="bis527/scribe-template.tex">.tex</a> · <a href="bis527/scribe-template.pdf">.pdf</a> · <a href="bis527/scribe-refs.bib">.bib</a>) and read the example notes for <a href="bis527/example-lec01-what-is-data-science.pdf">Lecture 1</a>, <a href="bis527/scribe-lec02-parikh.pdf">Lecture 2</a> and <a href="bis527/scribe-lec03-parikh.pdf">Lecture 3</a>. Submit both .tex and .pdf on <a href="https://yale.instructure.com/courses/122186/assignments" target="_blank" rel="noopener">Canvas</a>. Per-lecture deadlines, and the graded student notes for each lecture, are in the <a href="#calendar">lecture calendar</a>.</p>'
+      answer: '<p>Each student scribes 2 lectures (9% each, 18% total). Assignments are on Canvas and change only for reasons such as illness. A scribe note is a self-contained chapter on the lecture topic, with references, that goes beyond what was covered in class; it becomes a shared resource for everyone. Use the LaTeX template (<a href="bis527/scribe-template.tex">.tex</a> · <a href="bis527/scribe-template.pdf">.pdf</a> · <a href="bis527/scribe-refs.bib">.bib</a>) and read the example notes for <a href="bis527/example-lec01-what-is-data-science.pdf">Lecture 1</a>, <a href="bis527/scribe-lec02-parikh.pdf">Lecture 2</a> and <a href="bis527/scribe-lec03-parikh.pdf">Lecture 3</a>. Submit both .tex and .pdf on <a href="https://yale.instructure.com/courses/122186/assignments" target="_blank" rel="noopener">Canvas</a>. Graded student notes are in the <a href="#calendar">lecture calendar</a>.</p>'
     },
     {
       id: 'quizzes',
